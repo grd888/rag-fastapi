@@ -11,4 +11,11 @@ dependencies = [
     "python-dotenv>=1.2.1",
     "python-multipart>=0.0.20",
     "uvicorn>=0.38.0",
+    "PyPDF2>=3.0.0",
+    "pytesseract>=0.3.10",
+    "PyMuPDF>=1.23.0",
+    "sqlalchemy>=2.0.44",
+    "psycopg2-binary>=2.9.11",
+    "sqlalchemy-utils>=0.42.0",
+    "pgvector>=0.4.1",
 ]
