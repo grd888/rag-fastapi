@@ -18,4 +18,5 @@ dependencies = [
     "psycopg2-binary>=2.9.11",
     "sqlalchemy-utils>=0.42.0",
     "pgvector>=0.4.1",
+    "nltk>=3.9.2",
 ]
